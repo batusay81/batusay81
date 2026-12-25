@@ -4,6 +4,12 @@
 
 I build and ship complete products: the Android app, the backend, the database and the cloud infrastructure behind them. My main project, **Quwi**, is live on Google Play.
 
+### Background
+
+- 🔐 **Security:** MSc in Cybersecurity (UNIR, Spain) · Microsoft Certified: Azure Security Engineer Associate (AZ-500) · ISO 27001:2022 Internal Auditor · application security and DevSecOps (SAST/DAST, API security with OAuth2/JWT/OIDC).
+- 🗄️ **Databases & infrastructure:** Azure SQL DBA at Kyndryl · Oracle RAC, SQL Server and PostgreSQL · data center design, firewalls and XDR/EDR in insurance, healthcare and government.
+- 📱 **Development:** Android (Kotlin, Jetpack Compose), Node.js and TypeScript, Google Cloud — applying all of the above *by design* in my own products.
+
 ---
 
 ## 🐹 Quwi — farm management app for guinea pig breeders
